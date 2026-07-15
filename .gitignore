@@ -1,0 +1,6 @@
+# Compiled MQL5 binaries / build artifacts (source-only repo)
+*.ex5
+*.ex4
+
+# Runtime data file fetched by the service (not source)
+ff_calendar_thisweek.json
